@@ -30,9 +30,7 @@ def test_wallet_creation_valid():
     assert wallet.student_id == "charlie.epita"
     assert wallet.balance_cents == 1500
     assert wallet.profile == "standard"
-    # 1. Create a Wallet with student_id="charlie.epita", balance_cents=1500, profile="standard"
-    # 2. Assert that attributes match expected values
-    # pass
+    
 
 
 def test_wallet_creation_negative_balance_raises():
